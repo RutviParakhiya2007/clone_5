@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-poppins bg-mercedes-black text-white overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .nav-link {
+    @apply text-white text-sm transition-colors duration-300 hover:text-mercedes-blue;
+  }
+  
+  .accent-link {
+    @apply inline-block px-5 py-2.5 mt-4 bg-mercedes-blue text-white rounded font-semibold uppercase transition-all duration-300 hover:bg-mercedes-blue-hover hover:shadow-lg hover:shadow-mercedes-blue/20;
+  }
+  
+  .section-title {
+    @apply text-2xl sm:text-3xl md:text-4xl font-bold mb-8 md:mb-12 text-center;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+  
+  .footer-col {
+    @apply opacity-0 translate-y-10 transition-all duration-1000;
+  }
+  
+  .footer-col.visible {
+    @apply opacity-100 translate-y-0;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+  
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+}
